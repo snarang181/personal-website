@@ -40,6 +40,7 @@ export const publications: Publication[] = [
     venue: 'A³ Workshop @ MICRO 2026',
     title: 'Right Fix, Wrong Reason: Repair and Diagnosis in a CHIA RTL Debugging Loop',
     authors: '<span class="you">Samarth Narang</span>, Brandon Reagen',
+    url: 'https://openreview.net/forum?id=ttSSGYDb82',
     code: 'https://github.com/snarang181/yarrow',
   },
   {
