@@ -20,21 +20,26 @@ export const publications: Publication[] = [
   },
   {
     venue: 'Submitted to ISCA 2027',
-    title: 'Pack Light, Walk Fast: Compact Page-Table Residency in Shared Caches',
+    title: 'Compressing Page-Table Leaves in Shared Caches',
     authors: '<span class="you">Samarth Narang</span>, Aamer Jaleel, Brandon Reagen',
-    url: '/papers/narang-leafpack-2026.pdf',
+    url: 'https://arxiv.org/abs/2611.24992',
   },
   {
     venue: 'Submitted to MLSys 2027',
-    title: 'CIVIC: Checking Index Lowering in Machine Learning Compilers',
+    title: 'Checking Tensor Index Transformations with Independent Contracts',
     authors: '<span class="you">Samarth Narang</span>, Brandon Reagen',
-    url: '/papers/narang-civic-2026.pdf',
+    url: 'https://arxiv.org/abs/2612.08140',
+  },
+  {
+    venue: 'Submitted to S&P 2027',
+    title: 'Quietus: Detecting False Finality in DMA Buffer Reclamation',
+    authors: '<span class="you">Samarth Narang</span>, Brandon Reagen',
+    url: 'https://arxiv.org/abs/2612.04862',
   },
   {
     venue: 'A³ Workshop @ MICRO 2026',
     title: 'Right Fix, Wrong Reason: Repair and Diagnosis in a CHIA RTL Debugging Loop',
     authors: '<span class="you">Samarth Narang</span>, Brandon Reagen',
-    url: '/papers/narang-right-fix-wrong-reason-micro26.pdf',
     code: 'https://github.com/snarang181/yarrow',
   },
   {
